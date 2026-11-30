@@ -1,0 +1,64 @@
+{
+  "title": "Kotlin Script - Custom Script",
+  "type": "VerticalLayout",
+  "elements": [
+    {
+      "type": "InputPathControl",
+      "label": "Working directory",
+      "scope": "#/properties/working-dir",
+      "options": {
+        "placeholder": "repository root",
+        "description": "Optional, set if differs from the checkout directory. [Learn more](https://www.jetbrains.com/help/teamcity/?Build+Working+Directory)."
+      }
+    },
+    {
+      "type": "Control",
+      "label": "Kotlin script",
+      "scope": "#/properties/content",
+      "options": {
+        "multi": true,
+        "description": ""
+      }
+    },
+    {
+      "type": "DockerImageControl",
+      "label": "Docker image",
+      "scope": "#/properties/docker-image"
+    },
+    {
+      "type": "JavaVersionPickerControl",
+      "label": "JDK",
+      "scope": "#/properties/jdk-home"
+    },
+    {
+      "type": "AdvancedSettingsSection",
+      "elements": [
+        {
+          "type": "ToolVersionControl",
+          "label": "Kotlin compiler",
+          "scope": "#/properties/compiler",
+          "options": {
+            "toolType": "kotlin.compiler",
+            "placeholder": "/opt/agent/kotlinc"
+          }
+        },
+        {
+          "type": "Control",
+          "label": "Script parameters",
+          "scope": "#/properties/arguments",
+          "options": {
+            "resizable": true
+          }
+        },
+        {
+          "type": "Control",
+          "label": "JVM command line parameters",
+          "scope": "#/properties/jvm-args",
+          "options": {
+            "resizable": true
+          }
+        }
+      ]
+    }
+  ]
+}
