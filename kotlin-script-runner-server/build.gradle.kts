@@ -13,6 +13,7 @@ version = pluginVersion!!
 
 dependencies {
     provided("com.zaxxer:HikariCP:4.0.3")
+    provided("com.google.code.findbugs:jsr305")
     implementation(platform("org.jetbrains.teamcity:bom:$teamcityVersion"))
     agent(project(path = ":kotlin-script-runner-agent", configuration = "plugin"))
     api(project(":kotlin-script-runner-common"))
